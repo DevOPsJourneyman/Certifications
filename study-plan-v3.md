@@ -118,6 +118,21 @@ Fluency = door opener for remote-EU dream role. Job-scout already collects de_DE
 - **Dead time = German time:** podcasts on Sat movement day + Wed–Fri commutes (~3–4h/wk, zero study-block cost)
 - **Post-Aug:** structured level push toward Goethe B2
 
+## GitHub cadence — every session ends with a push
+
+Rule: no study session closes without committing its artifact. ~5 min/session, zero extra study hours. Contribution graph stays green daily through the exact application window (Aug–Nov).
+
+| Day | Push to |
+|---|---|
+| Sat | Certifications — week reflection/plan note |
+| Sun | atlas-lab — playbooks, Terraform configs, lab log |
+| Mon | Certifications — MD-102 lab notes (+ atlas-lab verify commit in v3.2) |
+| Tue | Certifications — HP Autopilot/Intune lab notes and configs |
+| Wed–Fri | Certifications — study notes, Numbers Deck additions |
+| Sep+ | atlas-lab — capstone commits daily |
+
+Portfolio curation (job-scout publish, README rewrites, pins) is separate — tracked as T092, done outside study hours, deadline before MD-102 week.
+
 ## Lab hardware
 
 - 2–3 spare HP laptops — Windows Autopilot/Intune enrollment labs
