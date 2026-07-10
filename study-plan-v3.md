@@ -1,0 +1,127 @@
+# Study Plan v3 — Certs + DevOps + German (Unified)
+
+**Created:** 2026-07-10 · **Start:** Sat 2026-07-11 (Week 1, Day 1)
+**Supersedes:** v2 (cert-only, 9-week). Cert exam dates unchanged.
+**Two versions, one plan.** Both exist; execution decides which one any given week runs at. v3.1 is the guaranteed floor — it alone hits every deadline. v3.2 is the same plan with more fuel.
+
+---
+
+## Hard constraints
+
+- **All 3 certs by end of August 2026. Full stop.** Hours flex, dates never.
+- Week runs **Sat → Fri**. Sat/Sun/Mon = non-work days. Tue = WFH. Wed–Fri = office.
+- **Monday = big study day. Saturday = lightest day** (movement, reflection, socializing).
+- DevOps is always the shock absorber — cert hours never flex downward.
+
+## Exam calendar
+
+| Week | Dates | Exam |
+|---|---|---|
+| Wk 3 | Jul 25–31 | Apple paid practice exam (SUP booking gate) |
+| Wk 4 | Aug 1–7 | **SUP-2026** (end of week) |
+| Wk 6 | Aug 15–21 | **MD-102** (target Aug 18–19) |
+| Wk 7 | Aug 22–28 | Apple paid practice exam (DEP booking gate) |
+| Wk 8 | Aug 29–Sep 4 | **DEP-2026** |
+
+All Pearson VUE / OnVUE. Apple practice exams are paid, one-shot, 7-day retake lock — sit once, prepared, as booking gates.
+
+## MD-102 assessment milestones
+
+Baseline: ≤10/50 on official free practice assessment (measured Jul 2026).
+No weekly retakes — retake only after material is covered:
+
+- **Wk 3 Fri:** retake #1 (D1 + D2 covered) — score vs baseline
+- **Wk 5 Fri:** retake #2 (D3 covered — 42% of exam)
+- **Wk 6:** real exam
+
+These are study sessions, not rituals. Study methods: YouTube, websites, Anki Numbers Deck, Brainscape flash cards, hands-on labs.
+
+---
+
+## v3.1 — Standard (26h/wk)
+
+MD-102 ≈ 12h · ACIT ≈ 7h · DevOps ≈ 7h
+
+| Day | Hours | Content |
+|---|---|---|
+| **Sat** (light) | 3 | ACIT light reading 1.5h · Anki 0.5h · week reflect + plan 1h |
+| **Sun** | 5 | **Homelab — DevOps 4.5h** deep block + 0.5h log |
+| **Mon** (big day) | 7 | MD-102 4.5h (domain + deep lab) · ACIT 2.5h |
+| **Tue** (WFH) | 4.5 | MD-102 3h (HP Autopilot/Intune labs) · ACIT 1.5h |
+| **Wed** | 2.5 | MD-102 2h · Numbers Deck 0.5h |
+| **Thu** | 2.5 | DevOps theory 1.5h · ACIT 1h |
+| **Fri** | 2.5 | MD-102 2h · Anki/Brainscape 0.5h |
+
+## v3.2 — Aggressive (35h/wk)
+
+MD-102 ≈ 14h · ACIT ≈ 8h · DevOps ≈ 12.5h
+Same exam dates — extra hours buy cert buffer + double-speed DevOps, not compressed dates.
+
+| Day | Hours | Content |
+|---|---|---|
+| **Sat** (light) | 4 | ACIT 3h (reading/scenario drills, low-intensity) · reflect + plan 1h |
+| **Sun** | 7 | **Homelab #1 — DevOps 6.5h** deep build + 0.5h log |
+| **Mon** (big day) | 9 | MD-102 5h (domain + deep lab) · **Homelab #2 — DevOps 3h** (verify/document Sunday's build) · ACIT 1h |
+| **Tue** (WFH) | 6 | MD-102 3.5h (HP labs) · ACIT 2.5h |
+| **Wed** | 3 | MD-102 2.5h · Numbers Deck 0.5h |
+| **Thu** | 3 | DevOps theory 2h · ACIT 1h |
+| **Fri** | 3 | MD-102 2.5h · Anki/Brainscape 0.5h |
+
+### Switching between versions
+
+- Judgment call, any week. v3.2 Monday (9h) is the make-or-break day — if Mondays consistently overrun, drop to v3.1.
+- Two consecutive weeks feeling cooked → v3.1. No shame, no renegotiation.
+- Exam weeks (4, 6, 8): DevOps throttles to 2h (v3.1) / 4h (v3.2) maintenance; freed hours go to final cert review.
+
+---
+
+## Track content by week
+
+| Wk | MD-102 | ACIT | DevOps (v3.1 pace / v3.2 pace) |
+|---|---|---|---|
+| 1 | D1 Deploy Windows + Autopilot HP lab | SUP: device setup, Apple Account, iCloud | K8s decay check + Ansible setup, first playbooks |
+| 2 | D2 Identity & Compliance | SUP: networking, security, diagnostics | Ansible provisioning (0008–0009) / Ansible complete (0008–0010) |
+| 3 | D3 part 1 · **assessment retake #1** | SUP: iPhone/iPad support, full review · **paid practice (booking gate)** | Ansible finish (0010) / Terraform Proxmox provider (0011) |
+| 4 | D3 part 2 (light) | **SUP-2026 EXAM** | *maintenance only* |
+| 5 | D3 finish + D4 + Scripts & Remediations · **retake #2** | DEP: ABM, ADE vs User Enrollment | Terraform provider (0011) / fleet-as-code (0012, 0014) |
+| 6 | **MD-102 EXAM Aug 18–19** | DEP: config profiles, supervision | *maintenance only* |
+| 7 | — (hours flow to ACIT/DevOps) | DEP: Managed Apple IDs, Apps & Books, remote commands · **paid practice** | Terraform fleet (0012, 0014) / Prometheus + Grafana (0015) + capstone spec |
+| 8 | — | **DEP-2026 EXAM** | *maintenance* / capstone scaffold |
+
+**Note:** DevOps wks 1–3 content provisional pending weekend home-lab audit (T091) — verify actual wk-6 K8s/CI-CD state from spring plan; if worse than claimed, wk 1 becomes pure review.
+
+## September onward (post-certs)
+
+Full study budget (26h or 35h) flows to DevOps:
+
+- **v3.1 pace:** Sep wks 1–2 Terraform finish → Prometheus/Grafana → capstone Oct → done ~end Oct
+- **v3.2 pace:** capstone done ~mid-Sep → Terraform Associate exam late Sep
+
+**Capstone (0035):** zero-touch fleet pipeline — Terraform provisions Proxmox VM → Ansible configures → Prometheus monitors → GitHub Actions drives. Doubles as portfolio piece + Kambi Mac Platform Engineer pitch demo (T078).
+
+## Cert ladder
+
+| Cert | Cost | When | Why |
+|---|---|---|---|
+| MD-102 + SUP-2026 + DEP-2026 | funded/planned | Aug 2026 | Floor — Modern Workplace/EUC credential |
+| **Terraform Associate (003)** | ~$70 | Oct (v3.1) / late Sep (v3.2) | Best-value DevOps cert: cheapest, prep = wk-8 module + capstone, hard keyword in job filters |
+| **AZ-104** | $165 | Dec 2026 | Completes MS story (AZ-900 → MD-102 → AZ-104), Kambi-relevant, prerequisite for AZ-400 |
+| **Goethe-Zertifikat B1/B2** | ~€200–255 | 2027 | DACH market proof — recruiters treat Goethe B2 as real, "conversational" as noise |
+
+Skipped: LFCS (lab is the Linux proof), CKA (premature — revisit post-capstone if platform path solidifies), GH-200 (weak recognition).
+
+## German track (daily, outside study blocks)
+
+Fluency = door opener for remote-EU dream role. Job-scout already collects de_DE + de_CH markets. B2 = threshold where doors open.
+
+- **20–30 min daily:** Anki/Brainscape vocab + comprehensible input (Nicos Weg A1–B1, Easy German)
+- **Dead time = German time:** podcasts on Sat movement day + Wed–Fri commutes (~3–4h/wk, zero study-block cost)
+- **Post-Aug:** structured level push toward Goethe B2
+
+## Lab hardware
+
+- 2–3 spare HP laptops — Windows Autopilot/Intune enrollment labs
+- Spare M2 MBP — Apple/Mac labs (ABM-enrolled)
+- Kambi ABM read-only — DEP reference
+- Home lab: Proxmox (Atlas04), Newton (M2), Sparx (Pi) — DevOps substrate
+- iPhone/iPad for SUP iOS labs — **still unconfirmed; labs conditional**
