@@ -79,7 +79,7 @@ Same exam dates — extra hours buy cert buffer + double-speed DevOps, not compr
 
 | Wk | MD-102 | ACIT | DevOps (v3.1 pace / v3.2 pace) |
 |---|---|---|---|
-| 1 | D1 Deploy Windows + Autopilot HP lab | SUP: device setup, Apple Account, iCloud | K8s decay check + Ansible setup, first playbooks |
+| 1 | D1 Deploy Windows + Autopilot HP lab | SUP: device setup, Apple Account, iCloud | K8s rebuild-or-defer decision + Ansible setup, first playbooks |
 | 2 | D2 Identity & Compliance | SUP: networking, security, diagnostics | Ansible provisioning (0008–0009) / Ansible complete (0008–0010) |
 | 3 | D3 part 1 · **assessment retake #1** | SUP: iPhone/iPad support, full review · **paid practice (booking gate)** | Ansible finish (0010) / Terraform Proxmox provider (0011) |
 | 4 | D3 part 2 (light) | **SUP-2026 EXAM** | *maintenance only* |
@@ -88,7 +88,7 @@ Same exam dates — extra hours buy cert buffer + double-speed DevOps, not compr
 | 7 | — (hours flow to ACIT/DevOps) | DEP: Managed Apple IDs, Apps & Books, remote commands · **paid practice** | Terraform fleet (0012, 0014) / Prometheus + Grafana (0015) + capstone spec |
 | 8 | — | **DEP-2026 EXAM** | *maintenance* / capstone scaffold |
 
-**Note:** DevOps wks 1–3 content provisional pending weekend home-lab audit (T091) — verify actual wk-6 K8s/CI-CD state from spring plan; if worse than claimed, wk 1 becomes pure review.
+**Note (T091 audit done 2026-07-11, homelab CC):** k3s cluster is **gone** — zeus01–03 + kali01 VMs were destroyed during the Atlaspool migration; confirmed across all 4 PVE nodes, so there is nothing to decay-check. Wk 1 Sunday therefore opens with a decision, not review: **rebuild k3s** (~20 min per wiki runbook: Ubuntu VM + k3s install script) **vs go Ansible-first** on the live LXC fleet (0008–0010) and rebuild k3s when K8s content actually returns. Rest of the lab is healthy: 4-node PVE cluster quorate; atlas04 is now a dedicated inference node (RTX 3090 → Astro VM, Qwen3.5-27B at 192.168.0.25:8080 serving Ramon). Bonus for wk 7 (0015): GPU metrics exporter can go on Astro any time — Prometheus scrapes it later.
 
 ## September onward (post-certs)
 
