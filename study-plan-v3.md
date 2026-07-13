@@ -78,10 +78,10 @@ Same exam dates — extra hours buy cert buffer + double-speed DevOps, not compr
 
 | Wk | MD-102 | ACIT | DevOps (v3.1 pace / v3.2 pace) |
 |---|---|---|---|
-| 1 | see [`md-102/`](./md-102/) — build 1 (weeks 1–2 of content) | SUP: device setup, Apple Account, iCloud | K8s rebuild-or-defer decision + Ansible setup, first playbooks |
-| 2 | see `md-102/` — build 1 (weeks 1–2 of content) | SUP: networking, security, diagnostics | Ansible provisioning (0008–0009) / Ansible complete (0008–0010) |
-| 3 | see `md-102/` — build 2 · **assessment retake #1** | SUP: iPhone/iPad support, full review · **paid practice (booking gate)** | Ansible finish (0010) / Terraform Proxmox provider (0011) |
-| 4 | see `md-102/` — build 2 (light) | **SUP-2026 EXAM** | *maintenance only* |
+| 1 | see [`md-102/`](./md-102/) — build 1 (weeks 1–2 of content) | see [`apple-acit/`](./apple-acit/) — build 1 (weeks 1–2 of content) | K8s rebuild-or-defer decision + Ansible setup, first playbooks |
+| 2 | see `md-102/` — build 1 (weeks 1–2 of content) | see `apple-acit/` — build 1 (weeks 1–2 of content) | Ansible provisioning (0008–0009) / Ansible complete (0008–0010) |
+| 3 | see `md-102/` — build 2 · **assessment retake #1** | see `apple-acit/` — build 2 · **paid practice booking gate still applies, timing TBD against new pace** | Ansible finish (0010) / Terraform Proxmox provider (0011) |
+| 4 | see `md-102/` — build 2 (light) | **SUP-2026 EXAM target** | *maintenance only* |
 | 5 | see `md-102/` — build 3 · **retake #2** | DEP: ABM, ADE vs User Enrollment | Terraform provider (0011) / fleet-as-code (0012, 0014) |
 | 6 | **MD-102 EXAM Aug 18–19** | DEP: config profiles, supervision | *maintenance only* |
 | 7 | — (hours flow to ACIT/DevOps) | DEP: Managed Apple IDs, Apps & Books, remote commands · **paid practice** | Terraform fleet (0012, 0014) / Prometheus + Grafana (0015) + capstone spec |

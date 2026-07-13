@@ -15,7 +15,7 @@ Goal: all 3 passed by end of August 2026. **Non-negotiable — the schedule flex
 ## Structure
 
 - [`md-102/`](./md-102/) — Microsoft Intune Endpoint Administrator (built 2 weeks at a time, no fixed weekly schedule — see [`md-102/README.md`](./md-102/README.md))
-- [`apple-acit/`](./apple-acit/) — Apple SUP-2026 (Device Support) + DEP-2026 (Deployment & Management) (weeks 01–09)
+- [`apple-acit/`](./apple-acit/) — Apple SUP-2026 (Device Support) + DEP-2026 (Deployment & Management) (built 2 weeks at a time, no fixed weekly schedule — see [`apple-acit/README.md`](./apple-acit/README.md))
 
 ## Study Schedule
 
@@ -25,11 +25,11 @@ Goal: all 3 passed by end of August 2026. **Non-negotiable — the schedule flex
 
 | Week | Dates | MD-102 (~10.5h) | Apple (~7h) |
 |------|-------|--------|-------|
-| 1–2 | Jul 4–17 | see [`md-102/`](./md-102/) — built 2 weeks at a time, no fixed weekly content plan | SUP: device setup, Apple Account, iCloud, Managed Apple Accounts / SUP: iPhone/iPad — backup/restore, reset, cellular, Activation Lock, Lockdown Mode |
-| 3 | Jul 18–24 | see `md-102/` for next 2-week build | SUP: Mac — accounts, FileVault, startup/Recovery, diagnostics |
-| 4 | Jul 25–31 | see `md-102/` for next 2-week build | SUP: networking, security, updates/storage/Continuity — **practice exam Thu (booking gate)** |
-| 5 | Aug 1–7 | see `md-102/` for next 2-week build | DEP: ABM, ADE, supervision, enrollment types — **SUP-2026 exam this week** |
-| 6 | Aug 8–14 | see `md-102/` for next 2-week build | DEP: config profile payloads, DDM, VPP |
+| 1–2 | Jul 4–17 | see [`md-102/`](./md-102/) — built 2 weeks at a time, no fixed weekly content plan | see [`apple-acit/`](./apple-acit/) — built 2 weeks at a time, no fixed weekly content plan |
+| 3 | Jul 18–24 | see `md-102/` for next 2-week build | see `apple-acit/` for next 2-week build |
+| 4 | Jul 25–31 | see `md-102/` for next 2-week build | see `apple-acit/` for next 2-week build — **practice exam booking gate still applies, timing TBD against new pace** |
+| 5 | Aug 1–7 | see `md-102/` for next 2-week build | see `apple-acit/` for next 2-week build — **SUP-2026 exam target this week** |
+| 6 | Aug 8–14 | see `md-102/` for next 2-week build | see `apple-acit/` for next 2-week build |
 | 7 | Aug 15–21 | **MD-102 exam target Aug 18–19** | DEP final review + retrieval |
 | 8 | date TBD | — | — |
 | 9 | date TBD | — | **DEP-2026 exam** |
