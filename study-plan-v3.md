@@ -28,13 +28,12 @@ All Pearson VUE / OnVUE. Apple practice exams are paid, one-shot, 7-day retake l
 ## MD-102 assessment milestones
 
 Baseline: ≤10/50 on official free practice assessment (measured Jul 2026).
-No weekly retakes — retake only after material is covered:
+Content is built and studied 2 weeks at a time — see [`md-102/`](./md-102/) for the current build, no fixed weekly domain schedule. Retake only after a 2-week build is covered, not on a fixed calendar:
 
-- **Wk 3 Fri:** retake #1 (D1 + D2 covered) — score vs baseline
-- **Wk 5 Fri:** retake #2 (D3 covered — 42% of exam)
+- After each 2-week build lands: retake the free official practice assessment — score vs baseline
 - **Wk 6:** real exam
 
-These are study sessions, not rituals. Study methods: YouTube, websites, Anki Numbers Deck, Brainscape flash cards, hands-on labs.
+These are study sessions, not rituals. Study methods: YouTube, official Microsoft Learn modules, hands-on labs.
 
 ---
 
@@ -79,11 +78,11 @@ Same exam dates — extra hours buy cert buffer + double-speed DevOps, not compr
 
 | Wk | MD-102 | ACIT | DevOps (v3.1 pace / v3.2 pace) |
 |---|---|---|---|
-| 1 | D1 Deploy Windows + Autopilot HP lab | SUP: device setup, Apple Account, iCloud | K8s rebuild-or-defer decision + Ansible setup, first playbooks |
-| 2 | D2 Identity & Compliance | SUP: networking, security, diagnostics | Ansible provisioning (0008–0009) / Ansible complete (0008–0010) |
-| 3 | D3 part 1 · **assessment retake #1** | SUP: iPhone/iPad support, full review · **paid practice (booking gate)** | Ansible finish (0010) / Terraform Proxmox provider (0011) |
-| 4 | D3 part 2 (light) | **SUP-2026 EXAM** | *maintenance only* |
-| 5 | D3 finish + D4 + Scripts & Remediations · **retake #2** | DEP: ABM, ADE vs User Enrollment | Terraform provider (0011) / fleet-as-code (0012, 0014) |
+| 1 | see [`md-102/`](./md-102/) — build 1 (weeks 1–2 of content) | SUP: device setup, Apple Account, iCloud | K8s rebuild-or-defer decision + Ansible setup, first playbooks |
+| 2 | see `md-102/` — build 1 (weeks 1–2 of content) | SUP: networking, security, diagnostics | Ansible provisioning (0008–0009) / Ansible complete (0008–0010) |
+| 3 | see `md-102/` — build 2 · **assessment retake #1** | SUP: iPhone/iPad support, full review · **paid practice (booking gate)** | Ansible finish (0010) / Terraform Proxmox provider (0011) |
+| 4 | see `md-102/` — build 2 (light) | **SUP-2026 EXAM** | *maintenance only* |
+| 5 | see `md-102/` — build 3 · **retake #2** | DEP: ABM, ADE vs User Enrollment | Terraform provider (0011) / fleet-as-code (0012, 0014) |
 | 6 | **MD-102 EXAM Aug 18–19** | DEP: config profiles, supervision | *maintenance only* |
 | 7 | — (hours flow to ACIT/DevOps) | DEP: Managed Apple IDs, Apps & Books, remote commands · **paid practice** | Terraform fleet (0012, 0014) / Prometheus + Grafana (0015) + capstone spec |
 | 8 | — | **DEP-2026 EXAM** | *maintenance* / capstone scaffold |

@@ -14,7 +14,7 @@ Goal: all 3 passed by end of August 2026. **Non-negotiable — the schedule flex
 
 ## Structure
 
-- [`md-102/`](./md-102/) — Microsoft Intune Endpoint Administrator (weeks 01–08)
+- [`md-102/`](./md-102/) — Microsoft Intune Endpoint Administrator (built 2 weeks at a time, no fixed weekly schedule — see [`md-102/README.md`](./md-102/README.md))
 - [`apple-acit/`](./apple-acit/) — Apple SUP-2026 (Device Support) + DEP-2026 (Deployment & Management) (weeks 01–09)
 
 ## Study Schedule
@@ -25,14 +25,13 @@ Goal: all 3 passed by end of August 2026. **Non-negotiable — the schedule flex
 
 | Week | Dates | MD-102 (~10.5h) | Apple (~7h) |
 |------|-------|--------|-------|
-| 1 | Jul 4–10 | D1: Deploy Windows | SUP: device setup, Apple Account, iCloud, Managed Apple Accounts |
-| 2 | Jul 11–17 | D2: Identity & Compliance | SUP: iPhone/iPad — backup/restore, reset, cellular, Activation Lock, Lockdown Mode |
-| 3 | Jul 18–24 | Catchup/review buffer | SUP: Mac — accounts, FileVault, startup/Recovery, diagnostics |
-| 4 | Jul 25–31 | D3 Part 1: config profiles, LAPS | SUP: networking, security, updates/storage/Continuity — **practice exam Thu (booking gate)** |
-| 5 | Aug 1–7 | D3 Part 2 + D4: compliance, MDE, apps | DEP: ABM, ADE, supervision, enrollment types — **SUP-2026 exam this week** |
-| 6 | Aug 8–14 | Full review + timed practice exam | DEP: config profile payloads, DDM, VPP |
-| 7 | Aug 15–21 | Final review + retrieval | DEP final review + retrieval |
-| 8 | date TBD | **MD-102 exam** | — |
+| 1–2 | Jul 4–17 | see [`md-102/`](./md-102/) — built 2 weeks at a time, no fixed weekly content plan | SUP: device setup, Apple Account, iCloud, Managed Apple Accounts / SUP: iPhone/iPad — backup/restore, reset, cellular, Activation Lock, Lockdown Mode |
+| 3 | Jul 18–24 | see `md-102/` for next 2-week build | SUP: Mac — accounts, FileVault, startup/Recovery, diagnostics |
+| 4 | Jul 25–31 | see `md-102/` for next 2-week build | SUP: networking, security, updates/storage/Continuity — **practice exam Thu (booking gate)** |
+| 5 | Aug 1–7 | see `md-102/` for next 2-week build | DEP: ABM, ADE, supervision, enrollment types — **SUP-2026 exam this week** |
+| 6 | Aug 8–14 | see `md-102/` for next 2-week build | DEP: config profile payloads, DDM, VPP |
+| 7 | Aug 15–21 | **MD-102 exam target Aug 18–19** | DEP final review + retrieval |
+| 8 | date TBD | — | — |
 | 9 | date TBD | — | **DEP-2026 exam** |
 
 Weeks 8–9 dates aren't fixed yet — pick a window that keeps the ~1-week gap between the last two exams while staying as close to end-of-August as practical.
